@@ -85,8 +85,6 @@ Whether you're sharing links in emails, documents, or on social platforms, **Bit
 ### Do I need an account to use BitLinks?
 > Nope. No account, no login, just 👇 paste & shorten.
 
-### Is BitLinks open-source?
-> 100%! Fork it, contribute, or use as a personal project/custom tool.
 
 ---
 
